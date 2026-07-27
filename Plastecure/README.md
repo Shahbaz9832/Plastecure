@@ -2,6 +2,12 @@
 
 ![Plastecure Banner](https://github.com/Falguni35/plastecure/blob/main/assets/logo_clean.jpg)
 
+
+
+# Live Demo Link 
+
+https://plastecure.netlify.app
+
 ## 🌍 Introduction
 
 Plastecure is an **IoT-based smart plastic waste management system** that enables efficient recycling by integrating **ESP32, Firebase/Supabase, and a modern web interface**. Users can scan and deposit plastic waste, track their contributions, and redeem incentives via an interactive dashboard.
